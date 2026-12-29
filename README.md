@@ -329,6 +329,7 @@ A curated list of AI tools and websites. To filter and edit the list yourself, c
 |LitRPG Adventures             |Gaming                                               |https://www.litrpgadventures.com                                                                    |
 |LiveReacting AI               |Avatars, Education Assistant, Video Generator        |https://www.livereacting.com/ai-host-for-live-stream                                                |
 |Lobe                          |Low-code/No-code                                     |https://www.lobe.ai                                                                                 |
+|LobbyClip                     |Video Generator                                      |https://www.lobbyclip.com/                                                                         |
 |LongShot                      |SEO                                                  |https://longshot.ai                                                                                 |
 |Looka                         |Logo Generator                                       |https://looka.grsm.io                                                                               |
 |Lookup                        |Code Assistant                                       |https://app.uselookup.com                                                                           |
